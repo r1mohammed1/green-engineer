@@ -335,3 +335,100 @@ grid-template-columns: 1fr;
 padding: 65px 8%;
 }
 }
+/* PROFESSIONAL PRESENCE */
+
+.professional-presence {
+padding: 80px 8%;
+text-align: center;
+}
+
+.section-heading span {
+letter-spacing: 3px;
+font-size: 11px;
+color: #a58b68;
+}
+
+.section-heading h2 {
+font-size: 36px;
+font-weight: 400;
+margin: 15px 0;
+}
+
+.section-heading p {
+color: #888;
+font-size: 14px;
+}
+
+.presence-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+margin-top: 40px;
+text-align: left;
+}
+
+.presence-card {
+border: 1px solid #dedbd5;
+background: transparent;
+}
+
+.presence-image {
+height: 210px;
+display: flex;
+align-items: center;
+justify-content: center;
+letter-spacing: 4px;
+font-size: 13px;
+color: white;
+}
+
+.portfolio-image {
+background: linear-gradient(135deg, #393a37, #77766e);
+}
+
+.linkedin-image {
+background: linear-gradient(135deg, #263b4a, #647985);
+}
+
+.presence-content {
+padding: 25px;
+}
+
+.presence-content h3 {
+font-size: 23px;
+font-weight: 400;
+}
+
+.presence-content p {
+color: #888;
+font-size: 13px;
+line-height: 1.8;
+}
+
+.presence-button {
+display: inline-block;
+margin-top: 15px;
+padding: 12px 20px;
+border: 1px solid #a58b68;
+color: inherit;
+text-decoration: none;
+font-size: 11px;
+letter-spacing: 1.5px;
+transition: 0.3s;
+}
+
+.presence-button:hover {
+background: #a58b68;
+color: white;
+}
+
+@media (max-width: 650px) {
+.presence-grid {
+grid-template-columns: 1fr;
+}
+
+.professional-presence {
+padding: 55px 6%;
+}
+}
+
